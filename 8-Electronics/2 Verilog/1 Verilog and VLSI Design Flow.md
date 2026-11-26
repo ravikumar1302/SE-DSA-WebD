@@ -1,6 +1,6 @@
 # Verilog and VLSI Design Flow
 
-📌 **Verilog** is a **Hardware Description Language (HDL)**. You use it to describe what a digital circuit should do, simulate it, and then let CAD tools turn it into real hardware. It is the main language of **VLSI** (Very Large Scale Integration) design.
+📌 **Verilog** is a **Hardware Description Language (HDL)**. You use it to describe what a digital circuit should do, simulate it and then let CAD tools turn it into real hardware. It is the main language of **VLSI** (Very Large Scale Integration) design.
 
 ## At a glance
 

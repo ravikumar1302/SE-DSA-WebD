@@ -1,4 +1,4 @@
-1. Think Cloud as Electricity, it is a service, provided by someone else, and we pay for what we use
+1. Think Cloud as Electricity, it is a service provided by someone else and we pay for what we use
 
 2. Cloud Service models :
     - **IaaS** : Infrastructure as a Service - Only hardware, resources (server and network) is provided, rest is done by user. E.g., AWS Elastic Compute Cloud (EC2). In IaaS, the users receive computing resources like software or hardware tools virtually over the internet. DigitalOcean, Linode, Rackspace are the examples of an IaaS service.
@@ -29,7 +29,7 @@
     - Analytics : Athena, EMR, CloudSearch
 
 6. Azure CDN (Content Delivery Network) : It is delivery network that fastly transfer viral data.
-    It delivers content while protecting apps, APIs and websites from cyberthreats, and works seamlessly with Azure services and modern content delivery network (CDN) technology.
+    It delivers content while protecting apps, APIs and websites from cyberthreats. It works seamlessly with Azure services and modern content delivery network (CDN) technology.
     Azure Content Delivery Network is a globally distributed network of servers that can efficiently deliver web content to consumers.
 
 7. AWS vs Azure services comparison :
@@ -59,7 +59,7 @@
             | Kinesis Analytics     | Stream Analytics, Azure Data Explorer, Data Lake Analytics, Data Lake Store         | Storage and analysis platforms that create insights from large quantities of data, or data that originates from many sources.                                                                                                                       |
             | QuickSight            | Power BI                                                                            | Business intelligence tools that build visualizations, perform ad hoc analysis and develop business insights from data.                                                                                                                           |
             | CloudSearch           | Cognitive Search                                                                    | Delivers full-text search and related search analytics and capabilities.                                                                                                                                                                           |
-            | Athena                | Data Lake Analytics, Azure Synapse Analytics                                        | Provides a serverless interactive query service that uses standard SQL for analyzing databases. Azure Synapse Analytics is a limitless analytics service that brings together data integration, enterprise data warehousing, and big data analytics. |
+            | Athena                | Data Lake Analytics, Azure Synapse Analytics                                        | Provides a serverless interactive query service that uses standard SQL for analyzing databases. Azure Synapse Analytics is a limitless analytics service that brings together data integration, enterprise data warehousing and big data analytics. |
             | Elasticsearch Service | Elastic on Azure                                                                    | Use the Elastic Stack (Elastic, Logstash and Kibana) to search, analyze and visualize in real time.                                                                                                                                             |
 
     - **Compute**
@@ -100,7 +100,7 @@
         | Relational database           | RDS                                                                                  | SQL Database, Database for MySQL, Database for PostgreSQL, Database for MariaDB | Managed relational database services in which resiliency, scale and maintenance are primarily handled by the Azure platform.                                                      |
         | Serverless relational database | Amazon Aurora Serverless                                                            | Azure SQL Database serverless, Serverless SQL pool in Azure Synapse Analytics | Database offerings that automatically scale compute based on the workload demand. You're billed per second for the actual compute used (Azure SQL) / data processed by queries (Azure Synapse Analytics Serverless). |
         | NoSQL                         | DynamoDB (Key-Value), SimpleDB, Amazon DocumentDB (Document), Amazon Neptune (Graph) | Azure Cosmos DB                                                             | Azure Cosmos DB is a globally distributed, multi-model database that natively supports multiple data models including key-value pairs, documents, graphs and columnar.               |
-        | Caching                       | ElastiCache, Amazon MemoryDB for Redis                                               | Cache for Redis                                                             | An in-memory–based, distributed caching service that provides a high-performance store that's typically used to offload nontransactional work from a database.                       |
+        | Caching                       | ElastiCache, Amazon MemoryDB for Redis                                               | Cache for Redis                                                             | An in-memory-based, distributed caching service that provides a high-performance store that's typically used to offload nontransactional work from a database.                       |
         | Database migration            | Database Migration Service                                                           | Database Migration Service                                                  | A service that executes the migration of database schema and data from one database format to a specific database technology in the cloud.                                            |
 
 ---

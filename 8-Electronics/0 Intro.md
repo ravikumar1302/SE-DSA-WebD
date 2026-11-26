@@ -6,7 +6,7 @@ The coding side of electronics: languages used to **describe hardware** (Verilog
 
 ## Why it matters
 
-Chips are not drawn by hand anymore. A designer writes the hardware as code, simulates it, then CAD tools convert it into gates and a physical layout. Knowing these languages helps in VLSI, FPGA and embedded roles, and shows how software ideas (modules, testing, scripting) are reused in hardware.
+Chips are not drawn by hand anymore. A designer writes the hardware as code, simulates it, then CAD tools convert it into gates and a physical layout. Knowing these languages helps in VLSI, FPGA and embedded roles. It also shows how software ideas (modules, testing, scripting) are reused in hardware.
 
 | Software world | Hardware world |
 |---|---|

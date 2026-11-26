@@ -29,7 +29,7 @@ A structured repository documenting my learning journey in
 
 > 📌 This is an evolving repository, content will continue to grow as I explore more concepts
 
-> 🔨 Currently working through: backend fundamentals
+> 🔨 Currently working through: backend fundamentals and app development
 
 ## 📂 Structure
 
