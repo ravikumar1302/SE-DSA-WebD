@@ -27,7 +27,12 @@ SE-DSA-WebD
 │   ├── 5 Projects                 (mini projects, local only)
 │   ├── 6 Rough or Practice area   (scratch work, local only)
 │   └── Images
-├── 4-DevOps-and-Cloud
+├── 4-App-Development
+│   ├── Commands Cheatsheet.md
+│   ├── 1 Common                   (storage, daily and weekly logic, Capacitor vs Flutter, ads, analytics)
+│   ├── 2 Android                  (Gradle, debug vs release, APK and AAB, signing, Play Console)
+│   └── 3 iOS                      (Xcode, signing, App Store Connect, TestFlight)
+├── 5-DevOps-and-Cloud
 │   ├── 1 Linux and Servers
 │   ├── 2 Cloud
 │   ├── 3 CI-CD
@@ -36,9 +41,9 @@ SE-DSA-WebD
 │   ├── 6 Observability
 │   ├── 7 Backups and Disaster Recovery
 │   └── 8 Infrastructure as Code
-├── 5-AI-Engineering               (LLM APIs, prompting, RAG, agents, evals)
-├── 6-Product-and-Program-Management (agile, estimation, roadmaps, specs, risk, releases, incidents)
-└── 7-Other                        (electronics coding basics, local only)
+├── 6-AI-Engineering               (LLM APIs, prompting, RAG, agents, evals)
+├── 7-Product-and-Program-Management (agile, estimation, roadmaps, specs, risk, releases, incidents)
+└── 8-Other                        (electronics coding basics, local only)
 ```
 
 Root files: general cheatsheets (`GIT_Workflow.md`, `Comments and Case-Sensitivity.md`, `md file methods.md`), `README.md` and this file.

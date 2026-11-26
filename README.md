@@ -43,10 +43,11 @@ SE-DSA-WebD
 │   ├── 3 Database        (SQL, PL/SQL)
 │   ├── 4 Adobe AEM
 │   └── 5 Projects
-├── 4-DevOps-and-Cloud     (Linux, AWS, CI/CD, containers, CDN, observability, backups, IaC)
-├── 5-AI-Engineering
-├── 6-Product-and-Program-Management
-└── 7-Other
+├── 4-App-Development      (Common, Android, iOS: storage, Gradle, builds, ads, analytics, store release)
+├── 5-DevOps-and-Cloud     (Linux, AWS, CI/CD, containers, CDN, observability, backups, IaC)
+├── 6-AI-Engineering
+├── 7-Product-and-Program-Management
+└── 8-Other
 ```
 
 See [folder_structure.md](folder_structure.md) for a more detailed map.
