@@ -43,7 +43,9 @@ SE-DSA-WebD
 │   └── 8 Infrastructure as Code
 ├── 6-AI-Engineering               (LLM APIs, prompting, RAG, agents, evals)
 ├── 7-Product-and-Program-Management (agile, estimation, roadmaps, specs, risk, releases, incidents)
-└── 8-Other                        (electronics coding basics, local only)
+└── 8-Electronics
+    ├── 1 Tcl-Tk                   (Tcl basics, scripting EDA tools)
+    └── 2 Verilog                  (HDL basics, VLSI design flow, design representation)
 ```
 
 Root files: general cheatsheets (`GIT_Workflow.md`, `Comments and Case-Sensitivity.md`, `md file methods.md`), `README.md` and this file.

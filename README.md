@@ -47,7 +47,7 @@ SE-DSA-WebD
 ├── 5-DevOps-and-Cloud     (Linux, AWS, CI/CD, containers, CDN, observability, backups, IaC)
 ├── 6-AI-Engineering
 ├── 7-Product-and-Program-Management
-└── 8-Other
+└── 8-Electronics          (Tcl, Verilog, VLSI design flow)
 ```
 
 See [folder_structure.md](folder_structure.md) for a more detailed map.
